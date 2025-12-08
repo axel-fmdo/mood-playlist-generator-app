@@ -230,13 +230,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - GitHub: @axel-fmdo (https://github.com/axel-fmdo)
 - LinkedIn: Axel Flores (www.linkedin.com/in/axel-fmdo)
 
-## 🙏 Acknowledgments
-
-- [Spotify Web API](https://developer.spotify.com/documentation/web-api) for the amazing API
-- [Tailwind CSS](https://tailwindcss.com/) for the utility-first CSS framework
-- [React](https://react.dev/) for the UI library
-- [Vite](https://vitejs.dev/) for the blazing fast build tool
-
 ## 📚 Resources
 
 - [Spotify API Documentation](https://developer.spotify.com/documentation/web-api)
