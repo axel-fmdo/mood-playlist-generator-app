@@ -20,6 +20,7 @@ const Playlists = () => {
         setFilteredPlaylists(data.items);
       } catch (err) {
         setError('Failed to load playlists. Please try logging in again.');
+        console.error(err);
       } finally {
         setLoading(false);
       }
